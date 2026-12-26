@@ -27,8 +27,8 @@ python3 src/summarize_flows.py data/sample_flows.csv
 Export the expected fields from a local PCAP (replace the input path):
 
 ```bash
-tshark -r capture.pcap -T fields -E header=y -E separator=, -E quote=d \\
-  -e frame.number -e frame.time -e ip.src -e ip.dst -e _ws.col.Protocol -e dns.qry.name \\
+tshark -r capture.pcap -T fields -E header=y -E separator=, -E quote=d \
+  -e frame.number -e frame.time -e ip.src -e ip.dst -e _ws.col.Protocol -e dns.qry.name \
   > data/flows.csv
 python3 src/summarize_flows.py data/flows.csv
 ```
